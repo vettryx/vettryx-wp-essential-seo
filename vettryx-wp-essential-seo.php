@@ -4,6 +4,9 @@
  * Plugin URI:  https://github.com/vettryx/vettryx-wp-core
  * Description: Módulo para otimização de SEO On-Page, sitemaps e redirecionamentos. Foco em performance e zero bloatware.
  * Version:     1.5.0
+ * Requires at least: 6.4
+ * Requires PHP: 8.2
+ * Text Domain: vettryx-wp-essential-seo
  * Author:      VETTRYX Tech
  * Author URI:  https://vettryx.com.br
  * License:     Proprietária (Uso Comercial Exclusivo)
